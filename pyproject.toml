@@ -1,0 +1,11 @@
+[project]
+name = "options-pricing-models"
+version = "0.1.0"
+description = "Options Pricing Models using PINNs"
+requires-python = ">=3.10"
+dependencies = [
+    "tensorflow",
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
